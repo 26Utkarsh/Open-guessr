@@ -1,0 +1,41 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Righteous&family=Kanit:ital,wght@0,400;0,600;0,800;1,400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif;
+  --font-game: 'Righteous', ui-sans-serif, system-ui, sans-serif;
+  --font-kanit: 'Kanit', ui-sans-serif, system-ui, sans-serif;
+}
+
+@keyframes float-world {
+  0% { transform: scale(1.05) translate(0%, 0%); }
+  50% { transform: scale(1.15) translate(-2%, 2%); }
+  100% { transform: scale(1.05) translate(2%, -2%); }
+}
+
+@keyframes pan-slow {
+  0% { background-position: 0% 50%; }
+  100% { background-position: 100% 50%; }
+}
+
+@keyframes gradient-x {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.animate-pan-slow {
+  animation: float-world 30s ease-in-out infinite alternate;
+}
+
+.animate-gradient-x {
+  animation: gradient-x 3s ease infinite;
+}
+
+/* Leaflet Container styling */
+.leaflet-container {
+  z-index: 10;
+  border-radius: 0.5rem;
+  background-color: #f3f4f6;
+}
+

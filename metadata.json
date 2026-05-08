@@ -1,0 +1,6 @@
+{
+  "name": "OpenGuessr",
+  "description": "A world exploration game where you guess your location based on Mapillary street view images.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
