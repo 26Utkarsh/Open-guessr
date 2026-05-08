@@ -1,20 +1,37 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# OpenGuessr 🌍
 
-# Run and deploy your AI Studio app
+OpenGuessr is a free, open-source world exploration game inspired by GeoGuessr. It drops you somewhere in the world using real street-level imagery, and your mission is to figure out where you are and guess your location on the map.
 
-This contains everything you need to run your app locally.
+Powered by **Mapillary API**, **React**, and **Leaflet**.
 
-View your app in AI Studio: https://ai.studio/apps/b6a6fc87-a2a8-4cd7-a736-cb1cd0844126
+## ✨ Features
 
-## Run Locally
+- 🗺️ **Real Street View:** Uses Mapillary's massive crowdsourced imagery network to drop you anywhere in the world.
+- 📍 **Interactive Minimap:** Click on the interactive map to lock in your guess.
+- 🎯 **Scoring System:** Calculates how close your guess is to the actual drop location and rewards you with points.
+- 🏙️ **Location Geocoding:** Automatically reveals the city/region name after you guess using OpenStreetMap Nominatim.
+- 📱 **Fully Responsive:** Sleek, modern UI that works perfectly on desktop and mobile browsers.
 
-**Prerequisites:**  Node.js
+## 🛠 Tech Stack
 
+- **Frontend Framework:** React 18 with TypeScript
+- **Build Tool:** Vite
+- **Styling:** Tailwind CSS
+- **Maps:** React-Leaflet (OpenStreetMap tiles)
+- **Street View:** Mapillary JS Viewer
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## 🔑 Prerequisites
+
+To run this application locally, you will need:
+1. **Node.js** (v18 or higher recommended)
+2. **Mapillary API Key**: You need a free Mapillary Client Access Token to load the street panoramas.
+   - Go to [Mapillary Developer Dashboard](https://www.mapillary.com/dashboard/developers)
+   - Create a new application
+   - Copy the "Client Token" (Client Access Token)
+
+## 🚀 Local Development Setup
+
+1. **Clone the repository** (if you haven't already):
+   ```bash
+   git clone https://github.com/your-username/openguessr.git
+   cd openguessr
